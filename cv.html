@@ -96,10 +96,10 @@
                   Built a post-training data pipeline using synthetic response generation, rejection sampling, deduplication, and quality filtering; applied LLM-as-a-judge scoring to construct high-contrast chosen and rejected response pairs for DPO training across agent tasks.
                 </li>
                 <li>
-                  Developed an evaluation platform for the full agent and its underlying models, measuring task completion, response quality, multimodal understanding, latency, and inference cost across text, image, and tool-use tasks to guide checkpoint and model selection.
+                  Built an evaluation platform for the full agent and underlying models, measuring long-horizon task completion, intermediate tool-use decisions, and multimodal response quality; compared quality, latency, and cost across checkpoints to guide model selection.
                 </li>
                 <li>
-                  Evaluated multi-turn agent safety through simulated users and OWASP-based red teaming; calibrated LLM judges against human ratings and assessed behavioral consistency across repeated runs, incorporating the findings into CI release gates for the agent.
+                  Evaluated multi-turn agents using simulated users and OWASP-based scenarios, testing instruction following, unsafe requests, and error recovery; compared LLM-judge scores with human ratings and analyzed failures across runs to improve reliability.
                 </li>
                 <li>
                   Deployed the Qwen model with vLLM on GPU Kubernetes clusters, tuning memory allocation, prefix caching, and serving controls for multi-region inference; implemented health probes and graceful draining to improve reliability and reduce MTTR by 30%.
